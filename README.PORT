@@ -1,0 +1,15 @@
+Porting
+
+Well, well u want to port this rom to ur phone, so:
+
+Requirements:
+1st: the base (rootfs) needs to be mine (but if 32-bit arm then i dont know)
+2nd: if its a close-to-mainline kernel then pass
+3rd: but if a downstream kernel then port some syscalls and CVEs
+4th: if u want it can be not updated but it SHOULD work
+5th: if it poorly works ALWAYS tell teh bugs and what is NOT working.
+6th: if u need to edit the /etc/local.d/xfce.start (like loading correct drivers) then yes.
+7th: u can customize the settings to make it styled rom since my looks like its purified ROM
+8th: edit the README so they know its yours
+9th: give credits to me, and it can be at the bottom of the README but credits exits
+10th: if u think about having a group of people building this ROM i allow it
